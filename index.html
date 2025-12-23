@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>「たつみさんのスタンプ」LINEスタンプ好評発売中！</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            background-color: #f8fafc;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .sticker-focus-container {
+            perspective: 1000px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        .sticker-card-mega-vertical {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            width: 100%;
+            max-width: 700px; 
+            margin: 0 auto;
+            pointer-events: none;
+            user-select: none;
+        }
+        .chat-bg {
+            background-color: #7494C0;
+        }
+        .bubble-left {
+            position: relative;
+            background-color: white;
+            border-radius: 1.25rem;
+            border-top-left-radius: 0.25rem;
+        }
+        .bubble-right-image {
+            position: relative;
+            border-radius: 1rem;
+        }
+        .review-card {
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .review-card:hover {
+            transform: translateY(-5px);
+        }
+        .star-rating button {
+            transition: color 0.2s;
+        }
+        .delete-btn {
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        .review-card:hover .delete-btn {
+            opacity: 1;
+        }
+        /* Loader style */
+        .loader {
+            border: 2px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 2px solid #ffffff;
+            width: 16px;
+            height: 16px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            margin-left: 8px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Hero Section -->
+    <header class="hero-gradient pt-16 pb-24 px-4 text-center text-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block bg-white px-4 py-1 rounded-full text-sm font-bold text-blue-600 mb-4 shadow-sm">
+                NEW RELEASE
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold drop-shadow-md mb-6">
+                たつみさんのスタンプ
+            </h1>
+            <p class="text-lg md:text-xl font-medium mb-10 opacity-90">
+                たつみさんの日常を彩る、使いやすさ抜群のスタンプが登場！
+            </p>
+            
+            <div class="relative inline-block mb-12">
+                <div class="bg-white p-4 rounded-3xl shadow-2xl float-animation border-4 border-blue-100">
+                    <img src="https://stickershop.line-scdn.net/stickershop/v1/product/32044259/LINEStorePC/main.png" 
+                         alt="たつみさんのスタンプ メイン画像" 
+                         class="rounded-2xl w-48 md:w-64"
+                         onerror="this.src='https://placehold.co/400x400?text=Tatsumi+Sticker'">
+                </div>
+                <div class="absolute -top-4 -right-4 text-4xl">🚀</div>
+                <div class="absolute -bottom-4 -left-4 text-4xl">🔥</div>
+            </div>
+
+            <div>
+                <a href="https://store.line.me/stickershop/product/32044259/ja" target="_blank" class="bg-[#06C755] hover:bg-[#05b34c] text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg transition duration-300 inline-flex items-center">
+                    <span>LINE STOREで購入する</span>
+                    <svg class="w-6 h-6 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 -mt-12">
+        <!-- Feature Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
+            <div class="bg-white p-8 rounded-3xl shadow-lg text-center border-b-4 border-blue-500">
+                <div class="text-4xl mb-4">🎨</div>
+                <h3 class="font-bold text-xl mb-2">ユニークな表情</h3>
+                <p class="text-gray-600 text-sm">たつみさんならではの表情豊かなイラストが勢揃い。</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-lg text-center border-b-4 border-green-500">
+                <div class="text-4xl mb-4">⚡</div>
+                <h3 class="font-bold text-xl mb-2">即レスに最適</h3>
+                <p class="text-gray-600 text-sm">パッと送れる便利なフレーズが盛りだくさん！</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-lg text-center border-b-4 border-yellow-500">
+                <div class="text-4xl mb-4">📣</div>
+                <h3 class="font-bold text-xl mb-2">個性が光る</h3>
+                <p class="text-gray-600 text-sm">普通のスタンプじゃ物足りないあなたへ。</p>
+            </div>
+        </div>
+
+        <!-- Stickers Gallery -->
+        <section class="mb-24">
+            <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 flex items-center justify-center">
+                <span class="bg-blue-400 h-1.5 w-16 md:w-24 mr-6 rounded"></span>
+                ラインナップ
+                <span class="bg-blue-400 h-1.5 w-16 md:w-24 ml-6 rounded"></span>
+            </h2>
+            <div class="sticker-focus-container px-2">
+                <div class="sticker-card-mega-vertical rounded-[3.5rem] p-6 shadow-2xl">
+                    <div class="bg-white rounded-[3rem] flex items-center justify-center overflow-hidden border border-gray-100">
+                        <img src="https://i.postimg.cc/Xqh05Rgn/IMG-0306.jpg" 
+                             alt="たつみさんのスタンプ 縦長最大級表示" 
+                             class="w-full h-auto object-contain shadow-inner">
+                    </div>
+                    <div class="mt-10 text-center pb-8">
+                        <h3 class="text-3xl font-bold text-gray-800 mb-2 tracking-wider">PICK UP STAMP</h3>
+                        <p class="text-xl text-gray-500">使い勝手抜群のメインスタンプ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Usage Mockup -->
+        <section class="mb-24 bg-blue-50 rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 border border-blue-100">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-bold mb-6 text-blue-900">いつものトークに<br><span class="text-blue-600">たつみさんのスパイス</span>を。</h2>
+                <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                    何気ない会話も, たつみさんのスタンプを使えばもっと盛り上がること間違いなし。
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center bg-white p-4 rounded-2xl shadow-sm">
+                        <span class="bg-blue-100 text-blue-600 w-8 h-8 flex items-center justify-center rounded-full mr-3 font-bold">1</span>
+                        <p class="font-medium">日常でヘビロテ確定のラインナップ</p>
+                    </div>
+                    <div class="flex items-center bg-white p-4 rounded-2xl shadow-sm">
+                        <span class="bg-blue-100 text-blue-600 w-8 h-8 flex items-center justify-center rounded-full mr-3 font-bold">2</span>
+                        <p class="font-medium">絶妙なシュールさと使いやすさの両立</p>
+                    </div>
+                    <div class="flex items-center bg-white p-4 rounded-2xl shadow-sm">
+                        <span class="bg-blue-100 text-blue-600 w-8 h-8 flex items-center justify-center rounded-full mr-3 font-bold">3</span>
+                        <p class="font-medium">友達へのちょっとしたサプライズに</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full max-w-[320px]">
+                <div class="chat-bg rounded-[2.5rem] border-8 border-gray-800 shadow-2xl overflow-hidden relative aspect-[9/16] p-4 flex flex-col space-y-4">
+                    <div class="flex items-start space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-gray-300 flex-shrink-0 flex items-center justify-center text-xs text-gray-600">友</div>
+                        <div class="flex flex-col">
+                            <span class="text-[10px] text-white/80 ml-1 mb-1">友達</span>
+                            <div class="bubble-left px-4 py-2 text-sm shadow-sm max-w-[200px]">
+                                お疲れ様！
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-end justify-end space-x-1">
+                        <div class="flex flex-col items-end justify-end pb-1">
+                            <span class="text-[8px] text-white/90 leading-none">既読</span>
+                            <span class="text-[8px] text-white/90 leading-none mt-0.5">12:34</span>
+                        </div>
+                        <div class="max-w-[130px]">
+                            <img src="https://i.postimg.cc/PfQV0nGK/wu-ti750-20251110114434.png" 
+                                 alt="たつみさんのスタンプ返信" 
+                                 class="bubble-right-image shadow-md hover:scale-105 transition-transform cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews-section" class="mb-24 px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-blue-900">
+                ユーザーの声
+            </h2>
+            
+            <div id="review-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <!-- 既存のクチコミ (削除不可) -->
+                <div class="review-card bg-white p-6 rounded-3xl shadow-md border-t-4 border-blue-400 flex flex-col justify-center min-h-[140px]">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic text-sm">
+                        「母にスタ連したら『もうええて』と言われました。日常会話にシュールさがプラスされ気に入っています。」
+                    </p>
+                </div>
+                <div class="review-card bg-white p-6 rounded-3xl shadow-md border-t-4 border-blue-400 flex flex-col justify-center min-h-[140px]">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic text-sm">
+                        「でぶすぎます」
+                    </p>
+                </div>
+                <div class="review-card bg-white p-6 rounded-3xl shadow-md border-t-4 border-blue-400 flex flex-col justify-center min-h-[140px]">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic text-sm">
+                        「一緒に暮らすと3日で2キロ増えます」
+                    </p>
+                </div>
+                <div class="review-card bg-white p-6 rounded-3xl shadow-md border-t-4 border-blue-400 flex flex-col justify-center min-h-[140px]">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed italic text-sm">
+                        「辰巳さんを知らない人にもっと辰巳さんを知ってもらったほうが面白いと思います！」
+                    </p>
+                </div>
+            </div>
+
+            <!-- 投稿フォーム -->
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-[2.5rem] shadow-xl border border-gray-100">
+                <h3 class="text-xl font-bold mb-6 text-center">クチコミを投稿する</h3>
+                
+                <div class="mb-4">
+                    <label class="block text-sm font-bold text-gray-700 mb-2">評価を選択</label>
+                    <div id="star-input" class="flex space-x-2 text-3xl star-rating">
+                        <button type="button" data-value="1" class="text-gray-300 hover:text-yellow-400">★</button>
+                        <button type="button" data-value="2" class="text-gray-300 hover:text-yellow-400">★</button>
+                        <button type="button" data-value="3" class="text-gray-300 hover:text-yellow-400">★</button>
+                        <button type="button" data-value="4" class="text-gray-300 hover:text-yellow-400">★</button>
+                        <button type="button" data-value="5" class="text-gray-300 hover:text-yellow-400">★</button>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label for="review-text" class="block text-sm font-bold text-gray-700 mb-2">コメント</label>
+                    <textarea id="review-text" rows="3" class="w-full p-4 rounded-2xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-400 transition-all text-sm" placeholder="辰巳さんのスタンプの感想を書いてね！"></textarea>
+                </div>
+
+                <button id="submit-review" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-full shadow-lg transition-all active:scale-95 flex items-center justify-center">
+                    <span id="submit-text">投稿する</span>
+                    <span id="submit-loader" class="loader hidden"></span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-16 px-4 text-center">
+        <h2 class="text-3xl font-bold mb-8 text-gray-900">「たつみさんのスタンプ」をゲット！</h2>
+        <div class="flex flex-col md:flex-row justify-center gap-4 mb-12">
+            <a href="https://line.me/S/sticker/32044259" class="bg-[#06C755] hover:bg-[#05b34c] text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg transition duration-300">
+                LINEアプリで購入
+            </a>
+            <a href="https://store.line.me/stickershop/product/32044259/ja" target="_blank" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold py-4 px-10 rounded-full text-xl shadow-md transition duration-300">
+                公式ストアで見る
+            </a>
+        </div>
+        <p class="text-sm text-gray-400">
+            © 2025 たつみさんのスタンプ / Tatsumi
+        </p>
+    </footer>
+
+    <!-- Firebase SDK Imports -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, onAuthStateChanged, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot, query, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Firebase Configuration
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'tatsumi-sticker-app';
+
+        let currentUser = null;
+        let selectedRating = 0;
+        const starButtons = document.querySelectorAll('#star-input button');
+        const reviewList = document.getElementById('review-list');
+        const submitBtn = document.getElementById('submit-review');
+        const reviewText = document.getElementById('review-text');
+        const submitText = document.getElementById('submit-text');
+        const submitLoader = document.getElementById('submit-loader');
+
+        // Auth Logic - Rule 3
+        const initAuth = async () => {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (err) {
+                console.error("Auth init error:", err);
+            }
+        };
+
+        onAuthStateChanged(auth, (user) => {
+            currentUser = user;
+            if (user) {
+                subscribeToReviews();
+            }
+        });
+
+        initAuth();
+
+        // Star Interaction Logic
+        starButtons.forEach(btn => {
+            btn.onclick = (e) => {
+                e.preventDefault(); // 防止 unwanted behaviors
+                selectedRating = parseInt(btn.getAttribute('data-value'));
+                updateStarsDisplay(selectedRating);
+            };
+            btn.onmouseenter = () => updateStarsDisplay(parseInt(btn.getAttribute('data-value')));
+            btn.onmouseleave = () => updateStarsDisplay(selectedRating);
+        });
+
+        function updateStarsDisplay(val) {
+            starButtons.forEach(btn => {
+                const starVal = parseInt(btn.getAttribute('data-value'));
+                btn.style.color = starVal <= val ? '#fbbf24' : '#d1d5db';
+            });
+        }
+
+        // Firestore Subscription - Rule 1 & 2
+        function subscribeToReviews() {
+            const q = collection(db, 'artifacts', appId, 'public', 'data', 'user_reviews');
+            
+            onSnapshot(q, (snapshot) => {
+                // Remove existing dynamic items
+                document.querySelectorAll('.dynamic-review').forEach(el => el.remove());
+
+                snapshot.forEach((docSnap) => {
+                    const data = docSnap.data();
+                    const card = document.createElement('div');
+                    card.className = "dynamic-review review-card bg-white p-6 rounded-3xl shadow-md border-t-4 border-blue-600 flex flex-col justify-center min-h-[140px]";
+                    
+                    const starsHtml = Array.from({length: 5}, (_, i) => 
+                        `<span class="${i < data.rating ? 'text-yellow-400' : 'text-gray-200'}">★</span>`
+                    ).join('');
+
+                    card.innerHTML = `
+                        ${data.userId === currentUser?.uid ? `
+                            <button class="delete-btn absolute top-3 right-3 text-gray-300 hover:text-red-500 transition-colors p-1" title="削除する">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                                </svg>
+                            </button>
+                        ` : ''}
+                        <div class="flex mb-3 text-sm">${starsHtml}</div>
+                        <p class="text-gray-700 leading-relaxed italic text-sm">「${data.content}」</p>
+                    `;
+
+                    const delBtn = card.querySelector('.delete-btn');
+                    if (delBtn) {
+                        delBtn.onclick = async (e) => {
+                            e.stopPropagation();
+                            try {
+                                await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'user_reviews', docSnap.id));
+                            } catch (err) {
+                                console.error("Delete failed:", err);
+                            }
+                        };
+                    }
+                    reviewList.appendChild(card);
+                });
+            }, (error) => console.error("Firestore Listen Error:", error));
+        }
+
+        // Post Logic
+        submitBtn.onclick = async () => {
+            const content = reviewText.value.trim();
+            if (!currentUser || selectedRating === 0 || !content) return;
+
+            submitBtn.disabled = true;
+            submitText.textContent = "送信中...";
+            submitLoader.classList.remove('hidden');
+
+            try {
+                await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'user_reviews'), {
+                    content: content,
+                    rating: selectedRating,
+                    userId: currentUser.uid,
+                    createdAt: serverTimestamp()
+                });
+
+                reviewText.value = '';
+                selectedRating = 0;
+                updateStarsDisplay(0);
+            } catch (err) {
+                console.error("Post Error:", err);
+            } finally {
+                submitBtn.disabled = false;
+                submitText.textContent = "投稿する";
+                submitLoader.classList.add('hidden');
+            }
+        };
+    </script>
+
+</body>
+</html>
